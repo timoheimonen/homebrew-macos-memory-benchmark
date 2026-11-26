@@ -4,8 +4,8 @@
 class MemoryBenchmark < Formula
   desc "Memory performance benchmark tool for macOS Apple Silicon"
   homepage "https://github.com/timoheimonen/macOS-memory-benchmark"
-  url "https://github.com/timoheimonen/macOS-memory-benchmark/archive/refs/tags/v.0.64.0.tar.gz"
-  sha256 "870ce38cfc368d3a2290989d2f0c7e758cd2a889a3ad23e25c606c3d8dd6b87c"
+  url "https://github.com/timoheimonen/macOS-memory-benchmark/archive/refs/tags/v.0.65.0.tar.gz"
+  sha256 "919acee416ade4cb6ab04210da115a25180194adf3b167b0d77adfecbe372892"
   license "GPL-3.0"
   head "https://github.com/timoheimonen/macOS-memory-benchmark.git", branch: "main"
 
